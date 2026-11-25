@@ -1,0 +1,23 @@
+# Credenciales: cada sketch tiene un secrets.example.h; la copia real no se sube
+secrets.h
+config.h
+.env
+*.pem
+*.crt
+*.key
+
+# Datos descargados del gateway (pueden incluir MAC reales de los dispositivos)
+datos_gemelo/
+*.jsonl
+
+# Compilación y editores
+build/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

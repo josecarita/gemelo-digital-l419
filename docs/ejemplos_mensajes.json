@@ -1,0 +1,42 @@
+[
+  {
+    "topic": "utec/gemelo/grupoX/nodo1/co2",
+    "payload": {"nodo":1,"mac":"AA:BB:CC:DD:EE:01","seq":152,"ts":1762963200123,"uptime_ms":760512,"perdidos":0,"tipo":"co2","co2_ppm":845,"delta_30s":12,"temp_c":24,"calentando":0,"nivel":"NORMAL","anomalias":"NINGUNA","anom_bits":0}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo1/co2",
+    "payload": {"nodo":1,"mac":"AA:BB:CC:DD:EE:01","seq":153,"ts":1762963205130,"uptime_ms":765515,"perdidos":0,"tipo":"co2","co2_ppm":1250,"delta_30s":320,"temp_c":25,"calentando":0,"nivel":"ALERTA","anomalias":"CO2_PICO_RAPIDO|CO2_ALERTA_VENTILACION","anom_bits":6}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo2/audio",
+    "payload": {"nodo":2,"mac":"AA:BB:CC:DD:EE:02","seq":4021,"ts":1762963200456,"uptime_ms":4021300,"perdidos":3,"tipo":"audio","leq_db":52.3,"lmax_db":68.1,"pico_db":81.4,"base_db":41.0,"freq_dom_hz":440,"tonal":0.35,"bloques_fuertes":4,"calibrando":0,"anomalias":"RUIDO_IMPACTO","anom_bits":2}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo3/gas",
+    "payload": {"nodo":3,"mac":"AA:BB:CC:DD:EE:03","seq":88,"ts":1762963201002,"uptime_ms":880210,"perdidos":0,"tipo":"gas","v_ao":0.842,"rs_r0":0.985,"do_alarma":0,"calentando":0,"anomalias":"NINGUNA","anom_bits":0}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo4/luz",
+    "payload": {"nodo":4,"mac":"AA:BB:CC:DD:EE:04","seq":75,"ts":1762963201310,"uptime_ms":750100,"perdidos":0,"tipo":"luz","lux":412.5,"lux_min":398.0,"lux_max":430.2,"lux_mesa_est":288.8,"luces_cambio":0,"anomalias":"NINGUNA","anom_bits":0}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo5/termico",
+    "payload": {"nodo":5,"mac":"AA:BB:CC:DD:EE:05","seq":160,"ts":1762963201777,"uptime_ms":800400,"perdidos":1,"tipo":"termico","entradas":2,"salidas":0,"ocupacion_est":14,"personas_en_vista":1,"cruces_dudosos":0,"t_fondo":22.45,"t_max":33.80,"calibrando":0,"anomalias":"NINGUNA","anom_bits":0}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo6/magnetico",
+    "payload": {"nodo":6,"mac":"AA:BB:CC:DD:EE:06","seq":95,"ts":1762963202050,"uptime_ms":950020,"perdidos":0,"tipo":"magnetico","puerta_abierta":1,"aperturas":3,"seg_abierta":42.5,"campo_raw":2310,"anomalias":"NINGUNA","anom_bits":0}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo7/ambiente",
+    "payload": {"nodo":7,"mac":"AA:BB:CC:DD:EE:07","seq":81,"ts":1762963202500,"uptime_ms":810000,"perdidos":0,"tipo":"ambiente","temp_c":27.84,"hum_pct":71.2,"pres_hpa":1008.35,"anomalias":"TEMP_FUERA_CONFORT|HUMEDAD_ALTA","anom_bits":6}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/nodo7/ambiente",
+    "payload": {"nodo":7,"mac":"AA:BB:CC:DD:EE:07","seq":82,"ts":null,"uptime_ms":820000,"perdidos":0,"tipo":"ambiente","temp_c":null,"hum_pct":null,"pres_hpa":null,"anomalias":"FALLO_SENSOR","anom_bits":1}
+  },
+  {
+    "topic": "utec/gemelo/grupoX/gateway/estado",
+    "payload": "online"
+  }
+]

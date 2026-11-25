@@ -12,4 +12,4 @@ Esta carpeta conserva la primera arquitectura del proyecto como referencia. **Ya
 Las claves se leen de variables de entorno (`INFLUX_PASSWORD`, `INFLUX_TOKEN`, `GRAFANA_PASSWORD`), que no se incluyen.
 Mosquitto aceptaba conexiones anónimas porque solo se usaba en pruebas dentro de una red local.
 
-Por qué se reemplazó: ver la sección «Evolución del proyecto» del [README principal](../README.md#evolución-del-proyecto).
+Por qué se reemplazó: ver la sección «Project evolution» del [README principal](../README.md#project-evolution).

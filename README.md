@@ -443,9 +443,10 @@ meetings.
 
 **Credits**
 
-- The **gateway** (`gateway_ap`) and the **base of the node firmware** come from code written by classmates in **another
-  PI3 team**. Our group updated it so that every team can access the data locally and add whatever it needs; the bridge,
-  the cloud integration and the documentation are Group 4's own work.
+- The **sensor node firmware** and the **gateway** (`gateway_ap`) are based on code written by classmates in **another PI3
+  team**. **José Carita** updated that code so that the sensors and the gateway work correctly and as intended, as a
+  functional shared base for every team in the class: each team can access the data locally and add whatever it needs.
+  The bridge, the cloud integration and the documentation are Group 4's own work.
 - The **web dashboard** is by **Alessandra Silva**; its code is not in this repository (only screenshots).
 - Each team in the course chose an approach for the digital twin; ours was **IoT**.
 
